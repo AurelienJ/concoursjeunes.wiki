@@ -38,3 +38,5 @@ Caution! PCs with arm architectures have not been tested and may not work.
 management page" height="300" />
 <img src="https://github.com/user-attachments/assets/2d661efb-e83a-4a51-80ae-1524bf2c106f" alt="screenshot results" title="Classement" height="300" />
 
+## User documentation (Actually only in French language)
+[French ConcoursJeunes userguide](blob:https://github.com/54c55331-d2cd-480d-8d06-b9dd21ab5e19)
